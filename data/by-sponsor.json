@@ -2,7 +2,7 @@
   {
     "leadSponsorName": "M.D. Anderson Cancer Center",
     "leadSponsorClass": "OTHER",
-    "trialCount": 400
+    "trialCount": 401
   },
   {
     "leadSponsorName": "Mayo Clinic",
@@ -17,17 +17,17 @@
   {
     "leadSponsorName": "Cairo University",
     "leadSponsorClass": "OTHER",
-    "trialCount": 284
+    "trialCount": 285
   },
   {
     "leadSponsorName": "Assistance Publique - Hôpitaux de Paris",
     "leadSponsorClass": "OTHER",
-    "trialCount": 276
+    "trialCount": 275
   },
   {
     "leadSponsorName": "Massachusetts General Hospital",
     "leadSponsorClass": "OTHER",
-    "trialCount": 262
+    "trialCount": 263
   },
   {
     "leadSponsorName": "VA Office of Research and Development",
@@ -42,7 +42,7 @@
   {
     "leadSponsorName": "Sun Yat-sen University",
     "leadSponsorClass": "OTHER",
-    "trialCount": 246
+    "trialCount": 245
   },
   {
     "leadSponsorName": "Memorial Sloan Kettering Cancer Center",
@@ -62,7 +62,7 @@
   {
     "leadSponsorName": "Stanford University",
     "leadSponsorClass": "OTHER",
-    "trialCount": 203
+    "trialCount": 204
   },
   {
     "leadSponsorName": "Johns Hopkins University",
@@ -87,7 +87,7 @@
   {
     "leadSponsorName": "Chinese University of Hong Kong",
     "leadSponsorClass": "OTHER",
-    "trialCount": 178
+    "trialCount": 176
   },
   {
     "leadSponsorName": "Washington University School of Medicine",
@@ -110,19 +110,19 @@
     "trialCount": 166
   },
   {
-    "leadSponsorName": "University of Colorado, Denver",
+    "leadSponsorName": "The University of Hong Kong",
     "leadSponsorClass": "OTHER",
     "trialCount": 162
   },
   {
-    "leadSponsorName": "The University of Hong Kong",
+    "leadSponsorName": "University of Colorado, Denver",
     "leadSponsorClass": "OTHER",
     "trialCount": 162
   },
   {
     "leadSponsorName": "AstraZeneca",
     "leadSponsorClass": "INDUSTRY",
-    "trialCount": 158
+    "trialCount": 159
   },
   {
     "leadSponsorName": "NYU Langone Health",
@@ -130,24 +130,24 @@
     "trialCount": 151
   },
   {
-    "leadSponsorName": "University of Washington",
+    "leadSponsorName": "Duke University",
     "leadSponsorClass": "OTHER",
-    "trialCount": 144
+    "trialCount": 143
   },
   {
-    "leadSponsorName": "Duke University",
+    "leadSponsorName": "Hospices Civils de Lyon",
     "leadSponsorClass": "OTHER",
     "trialCount": 142
   },
   {
-    "leadSponsorName": "Hospices Civils de Lyon",
+    "leadSponsorName": "University of Washington",
     "leadSponsorClass": "OTHER",
     "trialCount": 141
   },
   {
     "leadSponsorName": "Tanta University",
     "leadSponsorClass": "OTHER",
-    "trialCount": 137
+    "trialCount": 138
   },
   {
     "leadSponsorName": "Institute of Hematology & Blood Diseases Hospital, China",
@@ -155,14 +155,19 @@
     "trialCount": 131
   },
   {
+    "leadSponsorName": "Brigham and Women's Hospital",
+    "leadSponsorClass": "OTHER",
+    "trialCount": 128
+  },
+  {
     "leadSponsorName": "University of Pennsylvania",
     "leadSponsorClass": "OTHER",
     "trialCount": 128
   },
   {
-    "leadSponsorName": "Brigham and Women's Hospital",
-    "leadSponsorClass": "OTHER",
-    "trialCount": 128
+    "leadSponsorName": "Eli Lilly and Company",
+    "leadSponsorClass": "INDUSTRY",
+    "trialCount": 127
   },
   {
     "leadSponsorName": "University of Miami",
@@ -172,11 +177,6 @@
   {
     "leadSponsorName": "University of Michigan",
     "leadSponsorClass": "OTHER",
-    "trialCount": 126
-  },
-  {
-    "leadSponsorName": "Eli Lilly and Company",
-    "leadSponsorClass": "INDUSTRY",
     "trialCount": 126
   },
   {
@@ -205,18 +205,18 @@
     "trialCount": 121
   },
   {
-    "leadSponsorName": "Merck Sharp & Dohme LLC",
-    "leadSponsorClass": "INDUSTRY",
-    "trialCount": 120
-  },
-  {
     "leadSponsorName": "The University of Texas Health Science Center, Houston",
     "leadSponsorClass": "OTHER",
-    "trialCount": 120
+    "trialCount": 121
   },
   {
     "leadSponsorName": "Ruijin Hospital",
     "leadSponsorClass": "OTHER",
+    "trialCount": 120
+  },
+  {
+    "leadSponsorName": "Merck Sharp & Dohme LLC",
+    "leadSponsorClass": "INDUSTRY",
     "trialCount": 120
   },
   {
@@ -225,17 +225,17 @@
     "trialCount": 120
   },
   {
-    "leadSponsorName": "Northwestern University",
-    "leadSponsorClass": "OTHER",
-    "trialCount": 119
-  },
-  {
     "leadSponsorName": "Weill Medical College of Cornell University",
     "leadSponsorClass": "OTHER",
-    "trialCount": 119
+    "trialCount": 120
   },
   {
     "leadSponsorName": "Centre Hospitalier Universitaire, Amiens",
+    "leadSponsorClass": "OTHER",
+    "trialCount": 119
+  },
+  {
+    "leadSponsorName": "Northwestern University",
     "leadSponsorClass": "OTHER",
     "trialCount": 119
   },
@@ -255,9 +255,9 @@
     "trialCount": 115
   },
   {
-    "leadSponsorName": "Wake Forest University Health Sciences",
+    "leadSponsorName": "Icahn School of Medicine at Mount Sinai",
     "leadSponsorClass": "OTHER",
-    "trialCount": 114
+    "trialCount": 115
   },
   {
     "leadSponsorName": "Indiana University",
@@ -265,14 +265,9 @@
     "trialCount": 114
   },
   {
-    "leadSponsorName": "Icahn School of Medicine at Mount Sinai",
+    "leadSponsorName": "Wake Forest University Health Sciences",
     "leadSponsorClass": "OTHER",
     "trialCount": 114
-  },
-  {
-    "leadSponsorName": "University of Utah",
-    "leadSponsorClass": "OTHER",
-    "trialCount": 113
   },
   {
     "leadSponsorName": "University of Chicago",
@@ -280,9 +275,19 @@
     "trialCount": 113
   },
   {
+    "leadSponsorName": "University of Utah",
+    "leadSponsorClass": "OTHER",
+    "trialCount": 113
+  },
+  {
     "leadSponsorName": "University of Wisconsin, Madison",
     "leadSponsorClass": "OTHER",
-    "trialCount": 112
+    "trialCount": 111
+  },
+  {
+    "leadSponsorName": "Beijing Tiantan Hospital",
+    "leadSponsorClass": "OTHER",
+    "trialCount": 110
   },
   {
     "leadSponsorName": "University of California, San Diego",
@@ -290,9 +295,9 @@
     "trialCount": 110
   },
   {
-    "leadSponsorName": "Beijing Tiantan Hospital",
-    "leadSponsorClass": "OTHER",
-    "trialCount": 110
+    "leadSponsorName": "Pfizer",
+    "leadSponsorClass": "INDUSTRY",
+    "trialCount": 109
   },
   {
     "leadSponsorName": "The First Affiliated Hospital with Nanjing Medical University",
@@ -305,11 +310,6 @@
     "trialCount": 108
   },
   {
-    "leadSponsorName": "Pfizer",
-    "leadSponsorClass": "INDUSTRY",
-    "trialCount": 108
-  },
-  {
     "leadSponsorName": "Ain Shams University",
     "leadSponsorClass": "OTHER",
     "trialCount": 106
@@ -317,12 +317,12 @@
   {
     "leadSponsorName": "Karolinska Institutet",
     "leadSponsorClass": "OTHER",
-    "trialCount": 106
+    "trialCount": 105
   },
   {
     "leadSponsorName": "University of Pittsburgh",
     "leadSponsorClass": "OTHER",
-    "trialCount": 99
+    "trialCount": 98
   },
   {
     "leadSponsorName": "Tianjin Medical University Cancer Institute and Hospital",
@@ -340,17 +340,12 @@
     "trialCount": 94
   },
   {
-    "leadSponsorName": "Dana-Farber Cancer Institute",
-    "leadSponsorClass": "OTHER",
-    "trialCount": 93
-  },
-  {
     "leadSponsorName": "University of California, Davis",
     "leadSponsorClass": "OTHER",
     "trialCount": 93
   },
   {
-    "leadSponsorName": "University of Aarhus",
+    "leadSponsorName": "Dana-Farber Cancer Institute",
     "leadSponsorClass": "OTHER",
     "trialCount": 93
   },
@@ -358,6 +353,16 @@
     "leadSponsorName": "The Hong Kong Polytechnic University",
     "leadSponsorClass": "OTHER",
     "trialCount": 92
+  },
+  {
+    "leadSponsorName": "University of Aarhus",
+    "leadSponsorClass": "OTHER",
+    "trialCount": 92
+  },
+  {
+    "leadSponsorName": "GlaxoSmithKline",
+    "leadSponsorClass": "INDUSTRY",
+    "trialCount": 91
   },
   {
     "leadSponsorName": "University of Alberta",
@@ -368,11 +373,6 @@
     "leadSponsorName": "University of Illinois Chicago",
     "leadSponsorClass": "OTHER",
     "trialCount": 91
-  },
-  {
-    "leadSponsorName": "GlaxoSmithKline",
-    "leadSponsorClass": "INDUSTRY",
-    "trialCount": 90
   },
   {
     "leadSponsorName": "West China Hospital",
@@ -415,6 +415,11 @@
     "trialCount": 83
   },
   {
+    "leadSponsorName": "Copenhagen University Hospital, Rigshospitalet",
+    "leadSponsorClass": "OTHER",
+    "trialCount": 82
+  },
+  {
     "leadSponsorName": "University Hospital, Toulouse",
     "leadSponsorClass": "OTHER",
     "trialCount": 82
@@ -425,18 +430,13 @@
     "trialCount": 82
   },
   {
-    "leadSponsorName": "Copenhagen University Hospital, Rigshospitalet",
-    "leadSponsorClass": "OTHER",
-    "trialCount": 82
+    "leadSponsorName": "Sichuan Baili Pharmaceutical Co., Ltd.",
+    "leadSponsorClass": "INDUSTRY",
+    "trialCount": 81
   },
   {
     "leadSponsorName": "University Hospital, Clermont-Ferrand",
     "leadSponsorClass": "OTHER",
-    "trialCount": 81
-  },
-  {
-    "leadSponsorName": "Sichuan Baili Pharmaceutical Co., Ltd.",
-    "leadSponsorClass": "INDUSTRY",
     "trialCount": 81
   },
   {
@@ -445,17 +445,17 @@
     "trialCount": 80
   },
   {
+    "leadSponsorName": "University Hospital, Basel, Switzerland",
+    "leadSponsorClass": "OTHER",
+    "trialCount": 79
+  },
+  {
     "leadSponsorName": "University Hospital, Montpellier",
     "leadSponsorClass": "OTHER",
     "trialCount": 79
   },
   {
     "leadSponsorName": "Centre Hospitalier Universitaire de Nice",
-    "leadSponsorClass": "OTHER",
-    "trialCount": 79
-  },
-  {
-    "leadSponsorName": "University Hospital, Basel, Switzerland",
     "leadSponsorClass": "OTHER",
     "trialCount": 79
   },
@@ -472,11 +472,11 @@
   {
     "leadSponsorName": "Yonsei University",
     "leadSponsorClass": "OTHER",
-    "trialCount": 77
+    "trialCount": 76
   },
   {
-    "leadSponsorName": "University of Maryland, Baltimore",
-    "leadSponsorClass": "OTHER",
+    "leadSponsorName": "Hoffmann-La Roche",
+    "leadSponsorClass": "INDUSTRY",
     "trialCount": 75
   },
   {
@@ -485,8 +485,8 @@
     "trialCount": 74
   },
   {
-    "leadSponsorName": "Hoffmann-La Roche",
-    "leadSponsorClass": "INDUSTRY",
+    "leadSponsorName": "University of Maryland, Baltimore",
+    "leadSponsorClass": "OTHER",
     "trialCount": 74
   },
   {
@@ -495,7 +495,7 @@
     "trialCount": 73
   },
   {
-    "leadSponsorName": "University of Virginia",
+    "leadSponsorName": "Children's Hospital Medical Center, Cincinnati",
     "leadSponsorClass": "OTHER",
     "trialCount": 72
   },
@@ -505,7 +505,7 @@
     "trialCount": 72
   },
   {
-    "leadSponsorName": "Children's Hospital Medical Center, Cincinnati",
+    "leadSponsorName": "University of Virginia",
     "leadSponsorClass": "OTHER",
     "trialCount": 72
   },
@@ -522,7 +522,7 @@
   {
     "leadSponsorName": "Insel Gruppe AG, University Hospital Bern",
     "leadSponsorClass": "OTHER",
-    "trialCount": 70
+    "trialCount": 71
   },
   {
     "leadSponsorName": "Peking University People's Hospital",
@@ -545,14 +545,14 @@
     "trialCount": 68
   },
   {
-    "leadSponsorName": "Samsung Medical Center",
-    "leadSponsorClass": "OTHER",
+    "leadSponsorName": "Regeneron Pharmaceuticals",
+    "leadSponsorClass": "INDUSTRY",
     "trialCount": 68
   },
   {
-    "leadSponsorName": "Regeneron Pharmaceuticals",
-    "leadSponsorClass": "INDUSTRY",
-    "trialCount": 67
+    "leadSponsorName": "Samsung Medical Center",
+    "leadSponsorClass": "OTHER",
+    "trialCount": 68
   },
   {
     "leadSponsorName": "Chinese PLA General Hospital",
@@ -575,7 +575,22 @@
     "trialCount": 66
   },
   {
+    "leadSponsorName": "Shanghai Zhongshan Hospital",
+    "leadSponsorClass": "OTHER",
+    "trialCount": 65
+  },
+  {
+    "leadSponsorName": "University of California, Irvine",
+    "leadSponsorClass": "OTHER",
+    "trialCount": 65
+  },
+  {
     "leadSponsorName": "Baylor College of Medicine",
+    "leadSponsorClass": "OTHER",
+    "trialCount": 65
+  },
+  {
+    "leadSponsorName": "Oslo University Hospital",
     "leadSponsorClass": "OTHER",
     "trialCount": 65
   },
@@ -590,27 +605,12 @@
     "trialCount": 65
   },
   {
-    "leadSponsorName": "Shanghai Zhongshan Hospital",
+    "leadSponsorName": "The University of Texas Health Science Center at San Antonio",
     "leadSponsorClass": "OTHER",
-    "trialCount": 65
+    "trialCount": 64
   },
   {
     "leadSponsorName": "Northwell Health",
-    "leadSponsorClass": "OTHER",
-    "trialCount": 65
-  },
-  {
-    "leadSponsorName": "Oslo University Hospital",
-    "leadSponsorClass": "OTHER",
-    "trialCount": 65
-  },
-  {
-    "leadSponsorName": "University of California, Irvine",
-    "leadSponsorClass": "OTHER",
-    "trialCount": 65
-  },
-  {
-    "leadSponsorName": "The University of Texas Health Science Center at San Antonio",
     "leadSponsorClass": "OTHER",
     "trialCount": 64
   },
@@ -620,19 +620,14 @@
     "trialCount": 64
   },
   {
+    "leadSponsorName": "Mansoura University",
+    "leadSponsorClass": "OTHER",
+    "trialCount": 64
+  },
+  {
     "leadSponsorName": "Centre Hospitalier Universitaire de Saint Etienne",
     "leadSponsorClass": "OTHER",
     "trialCount": 63
-  },
-  {
-    "leadSponsorName": "Mansoura University",
-    "leadSponsorClass": "OTHER",
-    "trialCount": 63
-  },
-  {
-    "leadSponsorName": "Tongji Hospital",
-    "leadSponsorClass": "OTHER",
-    "trialCount": 62
   },
   {
     "leadSponsorName": "University Hospital, Lille",
@@ -640,7 +635,12 @@
     "trialCount": 62
   },
   {
-    "leadSponsorName": "Erasmus Medical Center",
+    "leadSponsorName": "Tongji Hospital",
+    "leadSponsorClass": "OTHER",
+    "trialCount": 62
+  },
+  {
+    "leadSponsorName": "The Cleveland Clinic",
     "leadSponsorClass": "OTHER",
     "trialCount": 61
   },
@@ -650,17 +650,12 @@
     "trialCount": 61
   },
   {
-    "leadSponsorName": "The Cleveland Clinic",
+    "leadSponsorName": "Erasmus Medical Center",
     "leadSponsorClass": "OTHER",
-    "trialCount": 60
+    "trialCount": 61
   },
   {
     "leadSponsorName": "Medical University of Vienna",
-    "leadSponsorClass": "OTHER",
-    "trialCount": 60
-  },
-  {
-    "leadSponsorName": "UNC Lineberger Comprehensive Cancer Center",
     "leadSponsorClass": "OTHER",
     "trialCount": 59
   },
@@ -675,6 +670,11 @@
     "trialCount": 59
   },
   {
+    "leadSponsorName": "UNC Lineberger Comprehensive Cancer Center",
+    "leadSponsorClass": "OTHER",
+    "trialCount": 59
+  },
+  {
     "leadSponsorName": "Zhejiang University",
     "leadSponsorClass": "OTHER",
     "trialCount": 59
@@ -685,7 +685,7 @@
     "trialCount": 57
   },
   {
-    "leadSponsorName": "Centre hospitalier de l'Université de Montréal (CHUM)",
+    "leadSponsorName": "Ohio State University Comprehensive Cancer Center",
     "leadSponsorClass": "OTHER",
     "trialCount": 56
   },
@@ -695,27 +695,17 @@
     "trialCount": 56
   },
   {
-    "leadSponsorName": "University Hospital, Ghent",
-    "leadSponsorClass": "OTHER",
-    "trialCount": 55
-  },
-  {
     "leadSponsorName": "Oregon Health and Science University",
     "leadSponsorClass": "OTHER",
-    "trialCount": 55
+    "trialCount": 56
   },
   {
-    "leadSponsorName": "Ohio State University Comprehensive Cancer Center",
+    "leadSponsorName": "Centre hospitalier de l'Université de Montréal (CHUM)",
     "leadSponsorClass": "OTHER",
-    "trialCount": 55
+    "trialCount": 56
   },
   {
-    "leadSponsorName": "St. Jude Children's Research Hospital",
-    "leadSponsorClass": "OTHER",
-    "trialCount": 55
-  },
-  {
-    "leadSponsorName": "Children's Hospital of Philadelphia",
+    "leadSponsorName": "University Hospital, Ghent",
     "leadSponsorClass": "OTHER",
     "trialCount": 55
   },
@@ -725,9 +715,14 @@
     "trialCount": 55
   },
   {
-    "leadSponsorName": "Sohag University",
+    "leadSponsorName": "Children's Hospital of Philadelphia",
     "leadSponsorClass": "OTHER",
-    "trialCount": 54
+    "trialCount": 55
+  },
+  {
+    "leadSponsorName": "St. Jude Children's Research Hospital",
+    "leadSponsorClass": "OTHER",
+    "trialCount": 55
   },
   {
     "leadSponsorName": "Sanofi",
@@ -740,17 +735,17 @@
     "trialCount": 54
   },
   {
-    "leadSponsorName": "Assiut University",
+    "leadSponsorName": "Sohag University",
     "leadSponsorClass": "OTHER",
-    "trialCount": 53
-  },
-  {
-    "leadSponsorName": "Peking University Third Hospital",
-    "leadSponsorClass": "OTHER",
-    "trialCount": 53
+    "trialCount": 54
   },
   {
     "leadSponsorName": "University of Kansas Medical Center",
+    "leadSponsorClass": "OTHER",
+    "trialCount": 54
+  },
+  {
+    "leadSponsorName": "Peking University Third Hospital",
     "leadSponsorClass": "OTHER",
     "trialCount": 53
   },
@@ -760,7 +755,17 @@
     "trialCount": 53
   },
   {
+    "leadSponsorName": "Assiut University",
+    "leadSponsorClass": "OTHER",
+    "trialCount": 53
+  },
+  {
     "leadSponsorName": "Assistance Publique Hopitaux De Marseille",
+    "leadSponsorClass": "OTHER",
+    "trialCount": 52
+  },
+  {
+    "leadSponsorName": "Alexandria University",
     "leadSponsorClass": "OTHER",
     "trialCount": 52
   },
@@ -768,6 +773,21 @@
     "leadSponsorName": "University Hospital, Angers",
     "leadSponsorClass": "OTHER_GOV",
     "trialCount": 52
+  },
+  {
+    "leadSponsorName": "University Medical Center Groningen",
+    "leadSponsorClass": "OTHER",
+    "trialCount": 51
+  },
+  {
+    "leadSponsorName": "Suzhou Suncadia Biopharmaceuticals Co., Ltd.",
+    "leadSponsorClass": "INDUSTRY",
+    "trialCount": 51
+  },
+  {
+    "leadSponsorName": "RenJi Hospital",
+    "leadSponsorClass": "OTHER",
+    "trialCount": 51
   },
   {
     "leadSponsorName": "Montefiore Medical Center",
@@ -780,29 +800,9 @@
     "trialCount": 51
   },
   {
-    "leadSponsorName": "Alexandria University",
-    "leadSponsorClass": "OTHER",
-    "trialCount": 51
-  },
-  {
-    "leadSponsorName": "RenJi Hospital",
-    "leadSponsorClass": "OTHER",
-    "trialCount": 51
-  },
-  {
-    "leadSponsorName": "Suzhou Suncadia Biopharmaceuticals Co., Ltd.",
-    "leadSponsorClass": "INDUSTRY",
-    "trialCount": 51
-  },
-  {
     "leadSponsorName": "University of Oklahoma",
     "leadSponsorClass": "OTHER",
     "trialCount": 51
-  },
-  {
-    "leadSponsorName": "University College, London",
-    "leadSponsorClass": "OTHER",
-    "trialCount": 50
   },
   {
     "leadSponsorName": "Jonsson Comprehensive Cancer Center",
@@ -810,12 +810,17 @@
     "trialCount": 50
   },
   {
-    "leadSponsorName": "University Medical Center Groningen",
+    "leadSponsorName": "Imperial College London",
     "leadSponsorClass": "OTHER",
     "trialCount": 50
   },
   {
-    "leadSponsorName": "Imperial College London",
+    "leadSponsorName": "University College, London",
+    "leadSponsorClass": "OTHER",
+    "trialCount": 50
+  },
+  {
+    "leadSponsorName": "Virginia Commonwealth University",
     "leadSponsorClass": "OTHER",
     "trialCount": 49
   },
@@ -825,22 +830,7 @@
     "trialCount": 49
   },
   {
-    "leadSponsorName": "Virginia Commonwealth University",
-    "leadSponsorClass": "OTHER",
-    "trialCount": 49
-  },
-  {
     "leadSponsorName": "Beni-Suef University",
-    "leadSponsorClass": "OTHER",
-    "trialCount": 48
-  },
-  {
-    "leadSponsorName": "McMaster University",
-    "leadSponsorClass": "OTHER",
-    "trialCount": 48
-  },
-  {
-    "leadSponsorName": "University Hospital, Brest",
     "leadSponsorClass": "OTHER",
     "trialCount": 48
   },
@@ -855,13 +845,23 @@
     "trialCount": 48
   },
   {
+    "leadSponsorName": "University Hospital, Brest",
+    "leadSponsorClass": "OTHER",
+    "trialCount": 48
+  },
+  {
     "leadSponsorName": "Takeda",
     "leadSponsorClass": "INDUSTRY",
     "trialCount": 48
   },
   {
-    "leadSponsorName": "Al-Azhar University",
+    "leadSponsorName": "McMaster University",
     "leadSponsorClass": "OTHER",
+    "trialCount": 48
+  },
+  {
+    "leadSponsorName": "Boehringer Ingelheim",
+    "leadSponsorClass": "INDUSTRY",
     "trialCount": 47
   },
   {
@@ -870,19 +870,14 @@
     "trialCount": 47
   },
   {
+    "leadSponsorName": "Al-Azhar University",
+    "leadSponsorClass": "OTHER",
+    "trialCount": 47
+  },
+  {
     "leadSponsorName": "University of Arizona",
     "leadSponsorClass": "OTHER",
     "trialCount": 47
-  },
-  {
-    "leadSponsorName": "Boehringer Ingelheim",
-    "leadSponsorClass": "INDUSTRY",
-    "trialCount": 47
-  },
-  {
-    "leadSponsorName": "Nanfang Hospital, Southern Medical University",
-    "leadSponsorClass": "OTHER",
-    "trialCount": 46
   },
   {
     "leadSponsorName": "Ottawa Hospital Research Institute",
@@ -890,7 +885,12 @@
     "trialCount": 46
   },
   {
-    "leadSponsorName": "Odense University Hospital",
+    "leadSponsorName": "Nanfang Hospital, Southern Medical University",
+    "leadSponsorClass": "OTHER",
+    "trialCount": 46
+  },
+  {
+    "leadSponsorName": "The First Affiliated Hospital of Xiamen University",
     "leadSponsorClass": "OTHER",
     "trialCount": 45
   },
@@ -900,23 +900,13 @@
     "trialCount": 45
   },
   {
-    "leadSponsorName": "The First Affiliated Hospital of Xiamen University",
+    "leadSponsorName": "Odense University Hospital",
     "leadSponsorClass": "OTHER",
     "trialCount": 45
   },
   {
-    "leadSponsorName": "Boston Children's Hospital",
-    "leadSponsorClass": "OTHER",
-    "trialCount": 44
-  },
-  {
     "leadSponsorName": "Amgen",
     "leadSponsorClass": "INDUSTRY",
-    "trialCount": 44
-  },
-  {
-    "leadSponsorName": "Universitair Ziekenhuis Brussel",
-    "leadSponsorClass": "OTHER",
     "trialCount": 44
   },
   {
@@ -925,12 +915,17 @@
     "trialCount": 44
   },
   {
-    "leadSponsorName": "University of Sao Paulo General Hospital",
+    "leadSponsorName": "Universitair Ziekenhuis Brussel",
     "leadSponsorClass": "OTHER",
-    "trialCount": 43
+    "trialCount": 44
   },
   {
-    "leadSponsorName": "GCS Ramsay Santé pour l'Enseignement et la Recherche",
+    "leadSponsorName": "Boston Children's Hospital",
+    "leadSponsorClass": "OTHER",
+    "trialCount": 44
+  },
+  {
+    "leadSponsorName": "The Methodist Hospital Research Institute",
     "leadSponsorClass": "OTHER",
     "trialCount": 43
   },
@@ -940,7 +935,12 @@
     "trialCount": 43
   },
   {
-    "leadSponsorName": "The Methodist Hospital Research Institute",
+    "leadSponsorName": "Istituto Ortopedico Rizzoli",
+    "leadSponsorClass": "OTHER",
+    "trialCount": 43
+  },
+  {
+    "leadSponsorName": "GCS Ramsay Santé pour l'Enseignement et la Recherche",
     "leadSponsorClass": "OTHER",
     "trialCount": 43
   },
@@ -950,19 +950,9 @@
     "trialCount": 43
   },
   {
-    "leadSponsorName": "Istituto Ortopedico Rizzoli",
+    "leadSponsorName": "University of Sao Paulo General Hospital",
     "leadSponsorClass": "OTHER",
     "trialCount": 43
-  },
-  {
-    "leadSponsorName": "Gustave Roussy, Cancer Campus, Grand Paris",
-    "leadSponsorClass": "OTHER",
-    "trialCount": 42
-  },
-  {
-    "leadSponsorName": "Hacettepe University",
-    "leadSponsorClass": "OTHER",
-    "trialCount": 42
   },
   {
     "leadSponsorName": "University of Oxford",
@@ -970,7 +960,7 @@
     "trialCount": 42
   },
   {
-    "leadSponsorName": "Zhejiang Cancer Hospital",
+    "leadSponsorName": "Gustave Roussy, Cancer Campus, Grand Paris",
     "leadSponsorClass": "OTHER",
     "trialCount": 42
   },
@@ -980,14 +970,19 @@
     "trialCount": 42
   },
   {
-    "leadSponsorName": "China National Center for Cardiovascular Diseases",
-    "leadSponsorClass": "OTHER_GOV",
-    "trialCount": 41
+    "leadSponsorName": "Zhejiang Cancer Hospital",
+    "leadSponsorClass": "OTHER",
+    "trialCount": 42
   },
   {
-    "leadSponsorName": "Sixth Affiliated Hospital, Sun Yat-sen University",
+    "leadSponsorName": "Hacettepe University",
     "leadSponsorClass": "OTHER",
-    "trialCount": 41
+    "trialCount": 42
+  },
+  {
+    "leadSponsorName": "China National Center for Cardiovascular Diseases",
+    "leadSponsorClass": "OTHER_GOV",
+    "trialCount": 42
   },
   {
     "leadSponsorName": "University of Missouri-Columbia",
@@ -996,6 +991,11 @@
   },
   {
     "leadSponsorName": "University Hospital, Rouen",
+    "leadSponsorClass": "OTHER",
+    "trialCount": 41
+  },
+  {
+    "leadSponsorName": "Sixth Affiliated Hospital, Sun Yat-sen University",
     "leadSponsorClass": "OTHER",
     "trialCount": 41
   }
