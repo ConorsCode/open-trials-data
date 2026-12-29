@@ -1,15 +1,15 @@
 [
   {
     "phase": "NA",
-    "trialCount": 26988
+    "trialCount": 26993
   },
   {
     "phase": "PHASE2",
-    "trialCount": 7037
+    "trialCount": 7036
   },
   {
     "phase": "PHASE1",
-    "trialCount": 3891
+    "trialCount": 3892
   },
   {
     "phase": "PHASE3",
@@ -17,11 +17,11 @@
   },
   {
     "phase": "PHASE1; PHASE2",
-    "trialCount": 2486
+    "trialCount": 2488
   },
   {
     "phase": "PHASE4",
-    "trialCount": 2286
+    "trialCount": 2288
   },
   {
     "phase": "EARLY_PHASE1",
@@ -29,6 +29,6 @@
   },
   {
     "phase": "PHASE2; PHASE3",
-    "trialCount": 702
+    "trialCount": 701
   }
 ]

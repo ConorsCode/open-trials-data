@@ -5,7 +5,7 @@
   },
   {
     "condition": "Stroke",
-    "trialCount": 597
+    "trialCount": 595
   },
   {
     "condition": "Prostate Cancer",
@@ -13,27 +13,27 @@
   },
   {
     "condition": "Obesity",
-    "trialCount": 441
+    "trialCount": 440
   },
   {
     "condition": "Cancer",
-    "trialCount": 340
+    "trialCount": 339
   },
   {
     "condition": "Depression",
-    "trialCount": 335
+    "trialCount": 333
   },
   {
     "condition": "Colorectal Cancer",
-    "trialCount": 321
+    "trialCount": 322
   },
   {
     "condition": "Healthy",
-    "trialCount": 307
+    "trialCount": 306
   },
   {
     "condition": "Anxiety",
-    "trialCount": 301
+    "trialCount": 302
   },
   {
     "condition": "Heart Failure",
@@ -85,7 +85,7 @@
   },
   {
     "condition": "Type 2 Diabetes",
-    "trialCount": 202
+    "trialCount": 201
   },
   {
     "condition": "Alzheimer Disease",
@@ -100,23 +100,23 @@
     "trialCount": 187
   },
   {
-    "condition": "Hepatocellular Carcinoma",
+    "condition": "Coronary Artery Disease",
     "trialCount": 184
   },
   {
-    "condition": "Coronary Artery Disease",
+    "condition": "Hepatocellular Carcinoma",
     "trialCount": 183
   },
   {
     "condition": "Multiple Sclerosis",
-    "trialCount": 181
-  },
-  {
-    "condition": "Cervical Cancer",
-    "trialCount": 169
+    "trialCount": 182
   },
   {
     "condition": "Cardiovascular Diseases",
+    "trialCount": 169
+  },
+  {
+    "condition": "Cervical Cancer",
     "trialCount": 169
   },
   {
@@ -125,7 +125,7 @@
   },
   {
     "condition": "Postoperative Pain",
-    "trialCount": 166
+    "trialCount": 167
   },
   {
     "condition": "Non-Small Cell Lung Cancer",
@@ -133,11 +133,15 @@
   },
   {
     "condition": "Healthy Volunteers",
-    "trialCount": 165
+    "trialCount": 164
   },
   {
     "condition": "Quality of Life",
-    "trialCount": 161
+    "trialCount": 162
+  },
+  {
+    "condition": "Endometrial Cancer",
+    "trialCount": 158
   },
   {
     "condition": "Aging",
@@ -145,10 +149,6 @@
   },
   {
     "condition": "Schizophrenia",
-    "trialCount": 158
-  },
-  {
-    "condition": "Endometrial Cancer",
     "trialCount": 158
   },
   {
@@ -161,7 +161,7 @@
   },
   {
     "condition": "Atrial Fibrillation",
-    "trialCount": 137
+    "trialCount": 136
   },
   {
     "condition": "Non Small Cell Lung Cancer",
@@ -200,11 +200,11 @@
     "trialCount": 121
   },
   {
-    "condition": "Alcohol Use Disorder",
+    "condition": "Melanoma",
     "trialCount": 120
   },
   {
-    "condition": "Melanoma",
+    "condition": "Alcohol Use Disorder",
     "trialCount": 120
   },
   {
@@ -216,15 +216,11 @@
     "trialCount": 118
   },
   {
-    "condition": "Pregnancy",
+    "condition": "Ischemic Stroke",
     "trialCount": 117
   },
   {
     "condition": "Head and Neck Squamous Cell Carcinoma",
-    "trialCount": 117
-  },
-  {
-    "condition": "Ischemic Stroke",
     "trialCount": 117
   },
   {
@@ -233,6 +229,10 @@
   },
   {
     "condition": "Diabetes Mellitus, Type 2",
+    "trialCount": 116
+  },
+  {
+    "condition": "Pregnancy",
     "trialCount": 116
   },
   {
@@ -248,7 +248,7 @@
     "trialCount": 114
   },
   {
-    "condition": "Asthma",
+    "condition": "Metastatic Breast Cancer",
     "trialCount": 112
   },
   {
@@ -256,7 +256,7 @@
     "trialCount": 112
   },
   {
-    "condition": "Metastatic Breast Cancer",
+    "condition": "Asthma",
     "trialCount": 112
   },
   {
@@ -272,27 +272,27 @@
     "trialCount": 110
   },
   {
+    "condition": "Healthy Participants",
+    "trialCount": 108
+  },
+  {
     "condition": "HIV",
     "trialCount": 108
   },
   {
-    "condition": "Healthy Participants",
-    "trialCount": 107
-  },
-  {
     "condition": "Atrial Fibrillation (AF)",
-    "trialCount": 106
+    "trialCount": 107
   },
   {
     "condition": "Diabetes",
     "trialCount": 104
   },
   {
-    "condition": "Obesity & Overweight",
+    "condition": "NSCLC",
     "trialCount": 103
   },
   {
-    "condition": "NSCLC",
+    "condition": "Obesity & Overweight",
     "trialCount": 103
   },
   {
@@ -304,28 +304,24 @@
     "trialCount": 99
   },
   {
-    "condition": "Solid Tumors",
-    "trialCount": 96
-  },
-  {
     "condition": "Sickle Cell Disease",
     "trialCount": 96
   },
   {
-    "condition": "Myelodysplastic Syndromes",
-    "trialCount": 95
+    "condition": "Solid Tumors",
+    "trialCount": 96
   },
   {
-    "condition": "Acute Lymphoblastic Leukemia",
-    "trialCount": 93
+    "condition": "Myelodysplastic Syndromes",
+    "trialCount": 94
   },
   {
     "condition": "Critical Illness",
     "trialCount": 93
   },
   {
-    "condition": "Pain Management",
-    "trialCount": 92
+    "condition": "Acute Lymphoblastic Leukemia",
+    "trialCount": 93
   },
   {
     "condition": "Cognitive Impairment",
@@ -333,6 +329,10 @@
   },
   {
     "condition": "Spinal Cord Injury",
+    "trialCount": 92
+  },
+  {
+    "condition": "Pain Management",
     "trialCount": 92
   },
   {
@@ -348,11 +348,11 @@
     "trialCount": 89
   },
   {
-    "condition": "Inflammation",
-    "trialCount": 86
+    "condition": "Low Back Pain",
+    "trialCount": 85
   },
   {
-    "condition": "Low Back Pain",
+    "condition": "Inflammation",
     "trialCount": 85
   },
   {
@@ -360,7 +360,7 @@
     "trialCount": 84
   },
   {
-    "condition": "Glioma",
+    "condition": "Sepsis",
     "trialCount": 83
   },
   {
@@ -368,11 +368,11 @@
     "trialCount": 83
   },
   {
-    "condition": "Colon Cancer",
+    "condition": "Mental Health",
     "trialCount": 83
   },
   {
-    "condition": "Mental Health",
+    "condition": "Glioma",
     "trialCount": 83
   },
   {
@@ -380,7 +380,7 @@
     "trialCount": 82
   },
   {
-    "condition": "Sepsis",
+    "condition": "Colon Cancer",
     "trialCount": 82
   },
   {
@@ -400,7 +400,7 @@
     "trialCount": 79
   },
   {
-    "condition": "Anesthesia",
+    "condition": "Crohn Disease",
     "trialCount": 78
   },
   {
@@ -412,8 +412,8 @@
     "trialCount": 78
   },
   {
-    "condition": "Crohn Disease",
-    "trialCount": 77
+    "condition": "Anesthesia",
+    "trialCount": 78
   },
   {
     "condition": "COPD",
@@ -432,11 +432,11 @@
     "trialCount": 75
   },
   {
-    "condition": "Atopic Dermatitis",
+    "condition": "Endometriosis",
     "trialCount": 74
   },
   {
-    "condition": "Endometriosis",
+    "condition": "Atopic Dermatitis",
     "trialCount": 74
   },
   {
@@ -456,19 +456,19 @@
     "trialCount": 71
   },
   {
-    "condition": "Chronic Kidney Disease",
-    "trialCount": 71
-  },
-  {
     "condition": "Acute Kidney Injury",
     "trialCount": 71
   },
   {
-    "condition": "Major Depressive Disorder (MDD)",
+    "condition": "Chronic Kidney Disease",
+    "trialCount": 71
+  },
+  {
+    "condition": "Frailty",
     "trialCount": 70
   },
   {
-    "condition": "Radiotherapy",
+    "condition": "Major Depressive Disorder (MDD)",
     "trialCount": 70
   },
   {
@@ -476,11 +476,7 @@
     "trialCount": 70
   },
   {
-    "condition": "HIV Infections",
-    "trialCount": 70
-  },
-  {
-    "condition": "Frailty",
+    "condition": "Radiotherapy",
     "trialCount": 70
   },
   {
@@ -488,15 +484,19 @@
     "trialCount": 70
   },
   {
-    "condition": "Esophageal Squamous Cell Carcinoma",
-    "trialCount": 69
+    "condition": "HIV Infections",
+    "trialCount": 70
   },
   {
     "condition": "Solid Tumor, Adult",
     "trialCount": 69
   },
   {
-    "condition": "Glaucoma",
+    "condition": "Esophageal Squamous Cell Carcinoma",
+    "trialCount": 69
+  },
+  {
+    "condition": "Brain Metastases",
     "trialCount": 68
   },
   {
@@ -504,15 +504,15 @@
     "trialCount": 68
   },
   {
-    "condition": "Brain Metastases",
+    "condition": "Glaucoma",
     "trialCount": 68
   },
   {
-    "condition": "Pancreatic Ductal Adenocarcinoma",
+    "condition": "Breast Neoplasms",
     "trialCount": 67
   },
   {
-    "condition": "Breast Neoplasms",
+    "condition": "Pancreatic Ductal Adenocarcinoma",
     "trialCount": 67
   },
   {
@@ -528,15 +528,15 @@
     "trialCount": 65
   },
   {
+    "condition": "Blood Pressure",
+    "trialCount": 64
+  },
+  {
     "condition": "Leukemia",
     "trialCount": 64
   },
   {
     "condition": "Chronic Kidney Diseases",
-    "trialCount": 64
-  },
-  {
-    "condition": "Blood Pressure",
     "trialCount": 64
   },
   {
@@ -560,15 +560,15 @@
     "trialCount": 59
   },
   {
-    "condition": "Insulin Resistance",
-    "trialCount": 59
-  },
-  {
     "condition": "Chronic Obstructive Pulmonary Disease",
     "trialCount": 59
   },
   {
-    "condition": "Metastatic Cancer",
+    "condition": "Insulin Resistance",
+    "trialCount": 59
+  },
+  {
+    "condition": "Pancreas Cancer",
     "trialCount": 58
   },
   {
@@ -576,15 +576,15 @@
     "trialCount": 58
   },
   {
-    "condition": "Pancreas Cancer",
+    "condition": "Metastatic Cancer",
     "trialCount": 58
   },
   {
-    "condition": "Infertility",
+    "condition": "Migraine",
     "trialCount": 57
   },
   {
-    "condition": "Migraine",
+    "condition": "Infertility",
     "trialCount": 57
   },
   {
@@ -596,10 +596,6 @@
     "trialCount": 56
   },
   {
-    "condition": "Renal Cell Carcinoma",
-    "trialCount": 56
-  },
-  {
     "condition": "Metastatic Colorectal Cancer",
     "trialCount": 56
   },
@@ -608,15 +604,15 @@
     "trialCount": 56
   },
   {
-    "condition": "Urothelial Carcinoma",
-    "trialCount": 55
-  },
-  {
-    "condition": "Bipolar Disorder",
-    "trialCount": 55
+    "condition": "Renal Cell Carcinoma",
+    "trialCount": 56
   },
   {
     "condition": "Brain Tumor",
+    "trialCount": 55
+  },
+  {
+    "condition": "Myocardial Infarction",
     "trialCount": 55
   },
   {
@@ -624,23 +620,31 @@
     "trialCount": 55
   },
   {
-    "condition": "Overweight and Obesity",
-    "trialCount": 54
+    "condition": "Bipolar Disorder",
+    "trialCount": 55
   },
   {
-    "condition": "Myocardial Infarction",
-    "trialCount": 54
+    "condition": "Urothelial Carcinoma",
+    "trialCount": 55
   },
   {
     "condition": "Healthy Adult Participants",
     "trialCount": 54
   },
   {
+    "condition": "Overweight and Obesity",
+    "trialCount": 54
+  },
+  {
+    "condition": "Periodontitis",
+    "trialCount": 53
+  },
+  {
     "condition": "Virtual Reality",
     "trialCount": 53
   },
   {
-    "condition": "Periodontitis",
+    "condition": "Neuropathic Pain",
     "trialCount": 53
   },
   {
@@ -648,7 +652,7 @@
     "trialCount": 53
   },
   {
-    "condition": "Small Cell Lung Cancer",
+    "condition": "Mantle Cell Lymphoma",
     "trialCount": 53
   },
   {
@@ -656,12 +660,12 @@
     "trialCount": 53
   },
   {
-    "condition": "Mantle Cell Lymphoma",
+    "condition": "Small Cell Lung Cancer",
     "trialCount": 53
   },
   {
-    "condition": "Neuropathic Pain",
-    "trialCount": 53
+    "condition": "Chronic Obstructive Pulmonary Disease (COPD)",
+    "trialCount": 52
   },
   {
     "condition": "Children",
@@ -676,15 +680,7 @@
     "trialCount": 52
   },
   {
-    "condition": "Opioid Use",
-    "trialCount": 52
-  },
-  {
-    "condition": "Chronic Obstructive Pulmonary Disease (COPD)",
-    "trialCount": 52
-  },
-  {
-    "condition": "Soft Tissue Sarcoma",
+    "condition": "Neuroblastoma",
     "trialCount": 51
   },
   {
@@ -692,7 +688,11 @@
     "trialCount": 51
   },
   {
-    "condition": "Cognition",
+    "condition": "Opioid Use",
+    "trialCount": 51
+  },
+  {
+    "condition": "Colorectal Neoplasms",
     "trialCount": 51
   },
   {
@@ -700,19 +700,19 @@
     "trialCount": 51
   },
   {
-    "condition": "Neuroblastoma",
+    "condition": "Soft Tissue Sarcoma",
     "trialCount": 51
   },
   {
-    "condition": "Osteoarthritis, Knee",
-    "trialCount": 50
-  },
-  {
     "condition": "Suicide",
+    "trialCount": 51
+  },
+  {
+    "condition": "Hodgkin Lymphoma",
     "trialCount": 50
   },
   {
-    "condition": "Colorectal Neoplasms",
+    "condition": "Osteoarthritis, Knee",
     "trialCount": 50
   },
   {
@@ -720,7 +720,7 @@
     "trialCount": 50
   },
   {
-    "condition": "Hodgkin Lymphoma",
+    "condition": "Cognition",
     "trialCount": 50
   },
   {
@@ -728,7 +728,11 @@
     "trialCount": 50
   },
   {
-    "condition": "Obsessive-Compulsive Disorder",
+    "condition": "Depressive Symptoms",
+    "trialCount": 49
+  },
+  {
+    "condition": "Septic Shock",
     "trialCount": 49
   },
   {
@@ -736,15 +740,15 @@
     "trialCount": 49
   },
   {
-    "condition": "Depressive Symptoms",
+    "condition": "Obsessive-Compulsive Disorder",
     "trialCount": 49
   },
   {
-    "condition": "Analgesia",
+    "condition": "Metastatic Solid Tumor",
     "trialCount": 48
   },
   {
-    "condition": "Metastatic Solid Tumor",
+    "condition": "Cirrhosis",
     "trialCount": 48
   },
   {
@@ -752,11 +756,7 @@
     "trialCount": 48
   },
   {
-    "condition": "Septic Shock",
-    "trialCount": 48
-  },
-  {
-    "condition": "Cirrhosis",
+    "condition": "Analgesia",
     "trialCount": 48
   },
   {
@@ -768,6 +768,22 @@
     "trialCount": 48
   },
   {
+    "condition": "Pancreatic Adenocarcinoma",
+    "trialCount": 47
+  },
+  {
+    "condition": "Fatigue",
+    "trialCount": 47
+  },
+  {
+    "condition": "Cholangiocarcinoma",
+    "trialCount": 47
+  },
+  {
+    "condition": "Gastric Adenocarcinoma",
+    "trialCount": 47
+  },
+  {
     "condition": "Pregnancy Related",
     "trialCount": 47
   },
@@ -776,27 +792,11 @@
     "trialCount": 47
   },
   {
-    "condition": "Cholangiocarcinoma",
-    "trialCount": 47
-  },
-  {
-    "condition": "Fatigue",
-    "trialCount": 47
-  },
-  {
-    "condition": "Pancreatic Adenocarcinoma",
-    "trialCount": 47
-  },
-  {
-    "condition": "Neuroendocrine Tumors",
-    "trialCount": 46
-  },
-  {
-    "condition": "Gastric Adenocarcinoma",
-    "trialCount": 46
-  },
-  {
     "condition": "Rheumatoid Arthritis (RA)",
+    "trialCount": 46
+  },
+  {
+    "condition": "Prostate Adenocarcinoma",
     "trialCount": 46
   }
 ]
